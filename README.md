@@ -1,17 +1,26 @@
-This is your group repo for your final project for COGS108.
+# Predicting NBA Team Success
 
-This repository is private, and is only visible to the course instructors and your group mates; it is not visible to anyone else.
+Does three-point shooting predict how often an NBA team wins, and is it **accuracy** or **volume** that matters?
 
-Template notebooks for each component are provided. The numbers on the notebook filenames provide the order things are due.  See the syllabus for the due dates in your quarter.
+▶ [Watch the presentation](https://drive.google.com/file/d/1brhHhVZ7bRViV-XwL2tHiBtLrJ-WVWCu/view) · [Project page](https://dylandjoko.page/nba-success-prediction.html)
 
-You will be graded based solely on the numbered Jupyter notebooks in this repository.  You will receive your grade and feedback on how to improve via GitHub Issues on this repository. 
+## Data
+About 12,000 regular-season games from 2010–2019, joined into 300 team-seasons.
+Source: [ADD DATA SOURCE]
 
-We have created a suggested organization for your repo, including directory structures for storing `./data`, `./results`, and for creating `./modules` that your notebooks can import. 
+## Methods
+- Exploratory analysis of shooting, defense, and win percentage
+- Correlation and multiple regression, controlling for two-point shooting and defense
+- 500 repeated 80/20 train/test splits
+- Out-of-sample test on the 2021–2023 seasons
 
-It's worth noting that `./data` is for storing local copies of the data, but by default this repo is configured to **not** allow you to store common datafiles in GitHub.  This is because GitHub has low limits on maximum file and repo size.  So instead you would download your data direct from its original provider or from your personal cloud storage. There are scripts inside some of the notebooks to download data from any URL to `./data`.  If you wish to remove this limitation and store small data files directly in your GitHub you should edit your `.gitignore` file.
+## Key findings
+- Three-point percentage vs. win percentage: **r = 0.53**, significant after controls (**p < 0.001**)
+- Accuracy explained about **28%** of the variation in winning; volume explained about **4%**
+- The model reached **R² = 0.75** on unseen seasons
 
-But this is *your* repo. You are free to manage the repo as you see fit, edit this README, add data files anywhere you want, etc. So long as there are the four numbered Jupyter notebooks in place on the due dates with the required information, the rest is up to you. 
-
-At the final project date there is an option to make your final project visible to others. If you choose this option, your final report (`03-FinalProject.ipynb`), including your names, will be made publicly visible in a collection of this quarter's projects. This repo itself will stay private. 
-
-Also, you are encouraged to share this project after the course and to add it to your portfolio. To keep your own copy of this repo, follow [these instructions](https://docs.google.com/document/d/1_PP-vlsyWjNegGGsmeDB5B-ltjYW1Db14q9dx3HM9e4/edit?usp=sharing)
+## Files
+| File | What it is |
+|---|---|
+| `Data.ipynb` | Data cleaning and validation |
+| `Project.ipynb` | Full analysis and conclusions |
