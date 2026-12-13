@@ -6,7 +6,7 @@ Does three-point shooting predict how often an NBA team wins, and is it **accura
 
 ## Data
 About 12,000 regular-season games from 2010–2019, joined into 300 team-seasons.
-Source: [ADD DATA SOURCE]
+Source: Kaggle Game-Level Datasets
 
 ## Methods
 - Exploratory analysis of shooting, defense, and win percentage
