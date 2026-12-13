@@ -2,7 +2,7 @@
 
 Does three-point shooting predict how often an NBA team wins, and is it **accuracy** or **volume** that matters?
 
-▶ [Watch the presentation](https://drive.google.com/file/d/1brhHhVZ7bRViV-XwL2tHiBtLrJ-WVWCu/view) · [Project page](https://dylandjoko.page/nba-success-prediction.html)
+▶ [Watch the presentation](https://drive.google.com/file/d/1brhHhVZ7bRViV-XwL2tHiBtLrJ-WVWCu/view)
 
 ## Data
 About 12,000 regular-season games from 2010–2019, joined into 300 team-seasons.
